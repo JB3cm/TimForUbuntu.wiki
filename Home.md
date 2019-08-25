@@ -14,7 +14,7 @@
 
 ```flatpak install TIM文件名称```
 
-* 运行TIM* 
+* 运行TIM
 
 ```flatpak run com.tencent.tim```
 
